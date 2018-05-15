@@ -1,0 +1,13 @@
+## 1) When variable will be immediately visible other threads 
+x Initializing an object reference from a static initializer;
+
+x Storing a reference to it into a volatile field or AtomicReference ;
+
+x Storing a reference to it into a final field of a properly constructed object;
+
+x Storing a reference to it into a field that is properly guarded by a lock.
+
+about final(It's because of Java Memory Model (JMM))
+
+Essentially, when you declare object field as final you need to initialize it in object's constructor and then final field won't change it's value. And JMM promises that after ctor is finished any thread will see the same (correct) value of final field. So, you won't need to use explicit synchronization, such as synchronize or Lock to allow all threads to see correct value of final field.
+
