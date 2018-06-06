@@ -13,3 +13,5 @@ Essentially, when you declare object field as final you need to initialize it in
 
 Static initializers are executed by the JVM at class initialization time; because of internal synchronization in the JVM, this mechanism is guaranteed to safely publish any objects initialized in this way[JLS 12.4.2].
 
+## 2)When does a thread die?
+All threads that are not daemon threads have died, either by returning from the call to the run method or by throwing an exception that propagates beyond the run method.
