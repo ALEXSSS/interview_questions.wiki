@@ -15,3 +15,18 @@ Static initializers are executed by the JVM at class initialization time; becaus
 
 ## 2)When does a thread die?
 All threads that are not daemon threads have died, either by returning from the call to the run method or by throwing an exception that propagates beyond the run method.
+
+## 3)Is blocking synchronized method interruptible?
+NO ,but below is the best way to achieve what you wanted to do!
+
+```public class Foo {
+    private final  Lock lock  = new ReentrantLock();
+    public void bar() throws InterruptedException {
+        lock.lockInterruptibly();
+        try {
+          // Do stuff
+        }finally {
+           lock.unlock()
+        }
+    }
+}```
