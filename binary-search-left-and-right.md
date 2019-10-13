@@ -9,8 +9,10 @@ static int binary_search_l(int val, int l, int r) {
             return binary_search_l(val, l, cur);
         }
         return binary_search_l(val, cur + 1, r);
-    }
+}
+```
 
+```
 static int binary_search_r(int val, int l, int r) {
         if (r == l) {
             return l;
