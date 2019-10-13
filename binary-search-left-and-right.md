@@ -1,5 +1,5 @@
 ```
-// return first equal or less
+// return the first equal or less
 static int binary_search_l(int val, int l, int r) {
         if (r == l) {
             return l;
