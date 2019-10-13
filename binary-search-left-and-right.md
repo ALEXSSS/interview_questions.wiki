@@ -1,4 +1,5 @@
 ```
+// return first equal or less
 static int binary_search_l(int val, int l, int r) {
         if (r == l) {
             return l;
@@ -13,6 +14,7 @@ static int binary_search_l(int val, int l, int r) {
 ```
 
 ```
+//return the first greater than val
 static int binary_search_r(int val, int l, int r) {
         if (r == l) {
             return l;
@@ -24,4 +26,6 @@ static int binary_search_r(int val, int l, int r) {
         }
         return binary_search_r(val, cur + 1, r);
     }
+
+//be careful with corner cases
 ```
