@@ -27,5 +27,5 @@ static int binary_search_r(int val, int l, int r) {
         return binary_search_r(val, cur + 1, r);
     }
 
-//be careful with corner cases
+//be careful with corner cases, you can add something from the right side, to eliminate them
 ```
