@@ -1,0 +1,1 @@
+https://docs.python.org/2.5/whatsnew/pep-343.html
