@@ -3,9 +3,9 @@ What you eager to learn, what you have learned so far? Provide DH team with feed
 
 Pre-word
 
-This essay was not written as scientific paper, but I had tried to not be so open in phrases, though I cannot imagine honest review, which follows some disciplinary rules. As I like this program, I wanted to write a good review, which hopefully will make some benefit for DH center.
+This essay was not written as scientific paper, though I had tried to not be so informal in phrases. I cannot imagine honest review, which follows some disciplinary rules. As I like this program, I wanted to write a good review, which hopefully will make some benefit for DH center.
 
-		An essay: Plan
+		Plan
 1) I will start with what I would want to learn as I was admitted in the program. 
 2) After that I will say what is needed to fulfil it.
 3) Other interests which I have acquired and how I see DH.
@@ -55,8 +55,11 @@ types of algorithms he/she tends to use mostly, for example, if it is NLP and da
 a) Consultancy
  I really like an idea to make some consultancy organisation from DH center as it was mentioned on a meeting, I had a work experience where I needed to contact with some people of similar business interests from London and can say that is common thing in the west countries, however, maybe it is quite impossible to realise fully in terms of Russian contemporary economical and political situation, but the idea is great and by means of big university as ITMO is, can be easily implemented partially, by that I mean maybe for a while it have not to be profitable as commercial company. 
 
-a) Out-Source
+b) Out-Source
  The second thing about ideas to suggest, I would propose to out-source DH center's work, by that I mean that DH center can find some projects and tasks for other universities students as well, of course, DH center would rather save the best projects for needs of its' own students, however, maybe it is better to out-source some of the projects and make brand name out such collaboration as well. The thing is, that it can be completely free, as DH center's students need to do their work for graduation, students from other universities also want to have their approved diplomas, having sign from well-known DH center can be quite beneficial for them. And it relates not only universities in general meaning, there are some other not commercial organisations which are looking for collaboration, and I would rather give them such work more willingly than standard universities, for example, Computer Science Center, which was founded by school of data analyse of Yandex and Jetbrains, students of this university work in many well-known companies such as Google, Facebook, Microsoft, Twitter and can tackle with problems of any complexity in machine-learning or software-engineering. To illustrate, if project is composite one and will contain a couple of microservices, and DH center does not have resources to do all parts of this project or, for example, microservice with machine-learning is too complex as implies usage state-of-the-art machine-learning algorithm and DH center does not have any student with such skills to be able to elaborate on it, than DH center can out-source this particular microservice for another university, assembly everything around and create completed product at the end.
+
+c) Noticeable
+ Finally, I would suggest to advertise DH center on all possible platforms, of course, it could be easier if some project would start to stand out and DH center would gain some popularity from it, but some popularity and projects which will be prominent in the future can come from advertising, as many students will be attracted to DH center programs by it. 
 
 №7 Conclusion
  Although, maybe now the goal of DH center is a little clouded as definition of DH itself, but I believe with time clarity of definition and demand for DH center's work will grow. People here are highly qualified to conduct educational work on incredibly high level, inviting foreign specialist and trying to find new subjects to be dealt with. The direction and desire are promising, not leaving any place for a doubt about the bright future of DH center. Simply to say, DH center is a great place to study in, I am really glad to have such an incredible opportunity. 
