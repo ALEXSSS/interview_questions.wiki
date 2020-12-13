@@ -50,7 +50,7 @@ a) optional courses
 
 a) STEM students
  Also, I think, that it would be a win for a program to have more STEM students on the board, as it would ignite many pet projects and faster knowledge sharing of technical subjects. Though, it will definitely would bring such problems as some STEM students leaving as they wanted purely technical master degree or something more related to machine learning and so on. Interview could be partial solution, but it is mystery for me without such experience, how to make it properly to recognise really motivated STEM students, maybe having a developer as an additional interviewer will help to recognise a psychological portrait of interviewed programmer. Additional interviewer can understand which particular 
-types of algorithms he/she tends to use mostly, for example, if it is NLP and data-visualisation algorithms than it a good premise to think that this specialist will want to do exactly something related to DH and will get pleasure from it.
+types of algorithms he/she tends to use mostly, for example, if it is NLP and data-visualisation algorithms than it is a good premise to think that this specialist will want to do exactly something related to DH and will get pleasure from it.
 
 №6 Ideas to improve 
 a) Consultancy
