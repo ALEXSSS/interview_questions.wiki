@@ -20,6 +20,7 @@ This essay was not written as scientific paper, though I had tried to not be so 
 6) Ideas to improve
    a) consultancy
    b) out-source
+   c) stand out
 7) Conclusion
 
 №1 (Why?)
