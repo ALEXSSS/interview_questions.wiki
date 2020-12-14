@@ -12,7 +12,7 @@ This essay was not written as scientific paper, though I had tried to not be so 
 4) What was good?
    a) meeting with scientists all over the world
    b) cozy atmosphere 
-   c) cultural institutions
+   c) collaboration
    d) supervision
 5) What could be better?
    a) optional courses (soft skills)
@@ -21,6 +21,7 @@ This essay was not written as scientific paper, though I had tried to not be so 
    a) consultancy
    b) out-source
    c) stand out
+   d) cultural institutions
 7) Conclusion
 
 №1 (Why?)
@@ -39,7 +40,7 @@ b) Atmosphere
  The type of atmosphere created around students is impressing, you feel like you are part of something moving farther and you are not considered to be something small and disappear-able yet, as this is done in all other places where I studied before. Managers of program try to comfort students and make their life, at least, emotionally easier, if they do not know something.
 
 c) Collaboration
- Saying a word about cultural institutions, in my opinion, with their projects (as I have seen it yet) it is good thing for people who want to make solely humanitarian work, or analyse something that was considered to be not particularly interesting before, as everything worthy would be definitely analysed already in such places. Collaboration with cultural institution, my opinion, is better to be based on a pattern, where DH initiative proposes some widely applied algorithm or software for needs of all cultural institutions. However, it raises again the same problem, though from a different facet as it is not about specific dataset anymore, namely how to find a super important abstract task which solution will be super challenging, but rewarding for all cultural institutions. Anyway it is good thing, as program managers try to support their students with themes provided by these places.
+ Collaboration in DH center is built around cultural institutions, international universities and other people interested in this field of study. DH center poses itself as an open organisation and tries to attract people for a dialog from many places and backgrounds and my opinion that this is a good policy.
 
 d) Supervision
  Supervision of the program "Data, Culture and Visualization" is on the level of European universities, supervisors are always willing to help and share their knowledge. It has been clearly seen that managers understand the idea how important to collaborate and improve, even this essay as assignment is a try to get feedback to become better. I think, that this continuous desire to be better is the only path to success.
@@ -61,6 +62,9 @@ b) Out-Source
 
 c) Noticeable
  Finally, I would suggest advertising DH center on all possible platforms, of course, it will be easier if some project start to stand out and DH center gains some popularity from it, but some popularity and projects which will be prominent in the future can come from advertising first, as many students will be attracted to DH center programs by it. I believe that DH center has already done it, but maybe there is some place for an improvement (Telegram channel/bot, YouTube channel and so on). 
+
+d) Cultural institutions
+ Saying a word about cultural institutions, it seems to be a good thing for people who want to make solely humanitarian work, or analyse/create some dataset that was considered to be not particularly important before, as everything popular would be definitely analysed already in such places. I personally would want to participate in such collaboration, but I would rather prefer that DH initiative will propose some widely applied algorithm or software for needs of all cultural institutions. However, it raises again the same problem, though from a different facet as it is not about specific dataset anymore, namely how to find a super important abstract task which solution will be super challenging, but rewarding for all cultural institutions. Not saying anything else, I see it as amazing thing that program managers try to support their students with themes provided by cultural institutions.
 
 №7 Conclusion
  Although, maybe now the goal of DH center is a little clouded as definition of DH itself, but I believe with time clarity of definition and demand for DH center's work will grow. People here are highly qualified to conduct educational work on incredibly high level, inviting foreign specialist and trying to find new subjects to be dealt with. The direction and desire are promising, not leaving any place for a doubt about the bright future of DH center. Simply to say, DH center is a great place to study in, I am really glad to have such an incredible opportunity. 
