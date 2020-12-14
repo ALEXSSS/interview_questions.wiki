@@ -43,7 +43,7 @@ c) Collaboration
  Collaboration in DH center is built around cultural institutions, international universities and other people interested in this field of study. DH center poses itself as an open organisation and tries to attract people for a dialog from many places and backgrounds and, my opinion, this is a good policy.
 
 d) Supervision
- Supervision of the program "Data, Culture and Visualization" is on the level of European universities, supervisors are always willing to help and share their knowledge. It has been clearly seen that managers understand the idea how important to collaborate and improve, even this essay as assignment is a try to get feedback to become better. I think, that this continuous desire to be better is the only path to success.
+ Supervision of the program "Data, Culture and Visualization" is on the level of European universities, supervisors are always willing to help and share their knowledge. It has been clearly seen that managers understand the idea how important to collaborate and improve, even this essay as assignment is a try to get feedback to become better. I think, that this continuous desire "to be better" is the only path to success.
 
 №5 (DH center program negative things)
 a) optional courses
