@@ -32,7 +32,11 @@ This essay was not written as scientific paper, though I had tried to not be so 
 №3 (What else?)
  Besides that, as I was going through the first semester, I have noticed that there is a strong demand for digitalization in many spheres of life, and not only in a field my colleagues and I are interested in. Humanitarian knowledge expressed in datasets of any nature could be conceived more profoundly by algorithms of contemporary data-science. And actually, I can see that in the future any research of a humanitarian discipline, which includes some dataset big enough for a researcher to not analyze it comfortably, will definitely include work with data-science algorithms (using computer languages or software) creating by itself the researcher's need and a sort of process which is tailored specifically for such kind of humanitarian studies. This process and tool-set forms another discipline which can be called DH, as I see it.
 
-№4 (DH center program positive things)
+№4 (DH center program)
+In this text I would also want to say a couple words about DH master center's master program, about its positive and negative sides. First, I will say about the strong points of this master program, mentioning good practices used during teaching, and after that I will mention a couple weak points, and finally I will propose some ideas for an improvement.
+
+Positive things:
+
 a) International
  That is incredible that DH center program has so many meetings with scientists all over the world, it gives feeling that this field of study is needed, and, by myself, I did not see anything similar before, it makes this master program special and unique for Russia. Definitely supervisors know how it must be done in good houses where students are going to learn something and share afterwards with colleagues from  other countries. 
 
