@@ -35,7 +35,7 @@ This essay was not written as scientific paper, though I had tried to not be so 
 №4 (DH center program)
 In this text I would also want to say a couple words about DH master center's master program, about its positive and negative sides. First, I will say about the strong points of this master program, mentioning good practices used during teaching, and after that I will mention a couple weak points, and finally I will propose some ideas for an improvement.
 
-Positive things:
+Very positive things:
 
 a) International
  That is incredible that DH center program has so many meetings with scientists all over the world, it gives feeling that this field of study is needed, and, by myself, I did not see anything similar before, it makes this master program special and unique for Russia. Definitely supervisors know how it must be done in good houses where students are going to learn something and share afterwards with colleagues from  other countries. 
